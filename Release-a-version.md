@@ -6,7 +6,7 @@ Before the release
 - [ ] Does the version file contain the same version as the release version ?
 - [ ] Is there a tag for the release ?
 - [ ] Are you one of the gem owner ?
-- [ ] Is 2FA activated on your account ?
+- [ ] Is 2FA activated on your rubygem account ?
 
 After the release
 - [ ] Is there a release containing the Changelog content for this release ?
