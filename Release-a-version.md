@@ -10,4 +10,4 @@ Before the release
 
 After the release
 - [ ] Is there a release containing the Changelog content for this release ?
-- [ ] Did you notify people about the release ? Always the chan #ad-localize and when there is an important/breaking change the chan #open-source
+- [ ] Do people know about the release ? Always notify the chan #ad-localize and when there is an important/breaking change the slack channels #open-source, #mobile and/or #ft-developers
