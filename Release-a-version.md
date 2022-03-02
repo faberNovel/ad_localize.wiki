@@ -9,5 +9,5 @@ Before the release
 - [ ] Is 2FA activated on your rubygem account ?
 
 After the release
-- [ ] Is there a release containing the Changelog content for this release ?
+- [ ] Is there a notification message containing the Changelog for this release ?
 - [ ] Do people know about the release ? Always notify the chan #ad-localize and when there is an important/breaking change the slack channels #open-source, #mobile and/or #ft-developers
