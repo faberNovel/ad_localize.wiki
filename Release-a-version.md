@@ -9,8 +9,8 @@ Before the release
 - [ ] Is 2FA activated on your rubygem account ?
 
 To release
-- [ ] bundle exec rake build 
-- [ ] bundle exec rake release 
+- [ ] `gem build ad_localize.gemspec`
+- [ ] `gem push <gem>` (ex: `gem push ad_localize-4.1.0.gem`)
 
 After the release
 - [ ] Is there a github release containing the Changelog ?
