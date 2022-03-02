@@ -8,6 +8,10 @@ Before the release
 - [ ] Are you one of the gem owner ?
 - [ ] Is 2FA activated on your rubygem account ?
 
+To release
+- [ ] bundle exec rake build 
+- [ ] bundle exec rake release 
+
 After the release
 - [ ] Is there a github release containing the Changelog ?
 - [ ] Do people know about the release ? Always notify the chan #ad-localize and when there is an important/breaking change the slack channels #open-source, #mobile and/or #ft-developers
